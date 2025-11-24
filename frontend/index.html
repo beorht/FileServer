@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud File Storage</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>☁️ Cloud File Storage</h1>
+            <p class="subtitle">Безопасное облачное хранилище ваших файлов</p>
+        </header>
+
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-icon">📁</div>
+                    <h2>Загрузить файлы</h2>
+                    <p>Перетащите файлы сюда или нажмите для выбора</p>
+                    <input type="file" id="fileInput" multiple hidden>
+                </div>
+                <button class="btn btn-primary" id="uploadBtn">Выбрать файлы</button>
+            </section>
+
+            <!-- Upload Progress -->
+            <section id="progressSection" class="progress-section" style="display: none;">
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+                    </div>
+                    <p id="progressText">0%</p>
+                </div>
+            </section>
+
+            <!-- Files List Section -->
+            <section class="files-section">
+                <h2>Мои файлы</h2>
+                <div id="filesList" class="files-list">
+                    <p class="empty-message">Файлы не найдены. Загрузите первый файл!</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Cloud File Storage. Максимальный размер файла: 5 МБ</p>
+        </footer>
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
